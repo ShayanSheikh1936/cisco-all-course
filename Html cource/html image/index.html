@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    link
+</head>
+<body>
+    <img src="2-spectre-unveiled-the-first-fully-electric-rolls-royce-front-3-4-1666037303.jpg" alt="1" 
+    srcset="3604096.jpg 480" sizes="(max-width: 480px) 95vw">
+    <iframe src="https://www.youtube.com/embed/VIDEO_ID" width="560" height="315" frameborder="0" allowfullscreen="true" sandbox="allow-popups allow-scripts"></iframe>
+    <h2>Choose the door game</h2>
+    <p>Open the door to see what's waiting for you behind it.</p>
+<img src="https://www.shutterstock.com/image-illustration/two-cars-presentation-isolated-on-260nw-35724175.jpg" usemap="#image-map">
+<map name="image-map">
+    <area target="_blank" alt="two cars" title="two cars" href="https://www.google.co.uk/" coords="298,206,5,52" shape="rect"></area>
+    <area target="_blank" alt="two cars" title="two cars" href="https://www.microsoft.com/en-pk/" coords="309,64,496,199" shape="rect"></area>
+</map>
+<!-- https://www.image-map.net/ image map generator -->
+<button id="getLocation">Get Location</button>
+  
+  <p id="result"></p>
+  
+  <script>
+    const getLocationButton = document.getElementById('getLocation');
+    const resultElement = document.getElementById('result');
+    
+    getLocationButton.addEventListener('click', () => {
+      if ("geolocation" in navigator) {
+        navigator.geolocation.getCurrentPosition((position) => {
+          const latitude = position.coords.latitude;
+          const longitude = position.coords.longitude;
+          resultElement.textContent = `Latitude: ${latitude}, Longitude: ${longitude}`;
+        });
+      } else {
+        resultElement.textContent = "Geolocation is not supported by your browser.";
+      }
+    });
+  </script>
+  <canvas id="myCanvas" width="300" height="200"></canvas>
+  
+  <script>
+    const canvas = document.getElementById("myCanvas");
+    const ctx = canvas.getContext("2d");
+
+    ctx.fillStyle = "black";
+    ctx.fillRect(10, 10, 200, 100);
+  </script>
+  <svg width="100" height="100">
+    <circle cx="50" cy="50" r="40" fill="black" />
+  </svg>
+  <!-- create this SVG with SVGREPO https://www.svgrepo.com/ -->
+</body>
+</html>

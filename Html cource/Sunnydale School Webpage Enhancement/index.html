@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunnydale School</title>
+    <style>
+        /* Page Title */
+        h1 {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1E90FF;
+        }
+
+        /* Body font */
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Section Headings (Refined Palette for Consistency) */
+        h2 {
+            color: #2E8B57; /* A calm green tone for all headings */
+            font-weight: bold;
+        }
+
+        /* Specific ID Styling */
+        #upcoming-events {
+            background-color: #FFFFE0;
+            padding: 10px;
+        }
+
+        /* Outdoor events class */
+        .outdoor {
+            background-color: #AFEEEE;
+            padding: 5px;
+            border: 1px solid #B0E0E6;
+        }
+
+        /* Contact info section */
+        .section {
+            background-color: #f8f3f3;
+            padding: 10px;
+        }
+
+        /* Optional: Make span styling more consistent */
+        span.event-date {
+            font-weight: bold;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Sunnydale School</h1>
+
+    <h2>Mission Statement</h2>
+    <p>At Sunnydale School, we aim to foster a supportive and inclusive learning environment where every student can achieve their full potential.</p>
+
+    <h2 id="upcoming-events">Upcoming Events</h2>
+    <ul>
+        <li data-event-type="indoor" title="Event Type: Indoor">Science Fair - <span class="event-date">June 10</span></li>
+        <li class="outdoor" data-event-type="outdoor" title="Event Type: Outdoor">Art Exhibition - <span class="event-date">June 15</span></li>
+        <li class="outdoor" data-event-type="outdoor" title="Event Type: Outdoor">Sports Day - <span class="event-date">June 20</span></li>
+    </ul>
+
+    <h2>Contact Us</h2>
+    <div class="section">
+        <p>Email: <a href="mailto:info@sunnydaleschool.edu" title="Click to copy email">info@sunnydaleschool.edu</a></p>
+        <p>Phone: <a href="tel:+1234567890" title="Click to copy phone number">+1 (234) 567-890</a></p>
+        <!-- Imagine clicking here shows a message: 'Thanks for reaching out!' -->
+    </div>
+    <div itemscope itemtype="http://schema.org/Person">
+        <h2 itemprop="name">John Smith</h2>
+        <p itemprop="jobTitle">Web Developer</p>
+        <p>
+          Contact me at:
+          <a href="mailto:john@smithwebsolutions.com"
+          itemprop="email">john@smithwebsolutions.com
+          </a>
+        </p>
+    </div>
+
+</body>
+</html>

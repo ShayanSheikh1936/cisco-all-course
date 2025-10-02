@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbor Light Community Center</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .center-and-space-content {
+      text-align: center;
+      padding: 10px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: #0056b3;
+    }
+    section {
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="center-and-space-content">
+      <img src="https://edube.org/uploads/media/default/0001/04/logo.jpg" alt="Harbor Light Community Center Logo" />
+      <h1>Welcome to Harbor Light Community Center</h1>
+    </div>
+  </header>
+
+  <nav role="navigation">
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Our Services</a></li>
+      <li><a href="#events">Join Our Events</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Us</h2>
+      <img src="https://edube.org/uploads/media/default/0001/04/community-center.jpg" alt="Harbor Light Community Center People" />
+      <p>Harbor Light Community Center is dedicated to fostering a strong sense of community through education, events, and outreach programs.</p>
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <p>We offer a wide range of services including after-school programs, senior activities, and free educational workshops for all age groups.</p>
+    </section>
+
+    <section id="events" itemscope itemtype="http://schema.org/Event">
+      <h2>Join Our Events</h2>
+      <p itemprop="description">
+        <strong>Annual Summer Festival</strong><br>
+        <time itemprop="startDate" datetime="2050-06-21">June 21, 2050</time>
+      </p>
+      <img src="data:image/jpeg;base64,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" alt="banner" aria-hidden="true">
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Email us at <a href="mailto:info@harborlight.com">info@harborlight.com</a></p>
+    <p>© 2050 Harbor Light Community Center</p>
+  </footer>
